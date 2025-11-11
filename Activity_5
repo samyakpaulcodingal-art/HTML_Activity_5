@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My School Website - Semantic HTML</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background-color: #34495e;
+            padding: 15px 0;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        nav li {
+            margin: 0 20px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #2c3e50;
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            background: white;
+            margin: 25px 0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid #3498db;
+        }
+        
+        section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ecf0f1;
+        }
+        
+        .about-school {
+            border-left-color: #e74c3c;
+        }
+        
+        .academics {
+            border-left-color: #2ecc71;
+        }
+        
+        .activities {
+            border-left-color: #f39c12;
+        }
+        
+        .achievements {
+            border-left-color: #9b59b6;
+        }
+        
+        article {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        article h3 {
+            color: #2980b9;
+            margin-bottom: 10px;
+        }
+        
+        aside {
+            background: #e8f4fc;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: 2px dashed #3498db;
+        }
+        
+        aside h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        figure {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 3px solid #bdc3c7;
+        }
+        
+        figcaption {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-top: 8px;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+        
+        footer p {
+            margin: 10px 0;
+        }
+        
+        .project-info {
+            background: #34495e;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 5px 0;
+            }
+            
+            header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DAV Public School</h1>
+        <p>Excellence in Education Since 1985</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section id="home" class="welcome-section">
+            <h2>Welcome to Our School</h2>
+            <p>DAV Public School is committed to providing quality education and holistic development to every student. We believe in nurturing young minds to become responsible citizens and future leaders.</p>
+            
+            <figure>
+                <img src="school-campus.jpg" alt="DAV Public School Campus" width="800" height="400">
+                <figcaption>Our beautiful school campus with modern facilities</figcaption>
+            </figure>
+        </section>
+        
+        <section id="about" class="about-school">
+            <h2>About Our School</h2>
+            <article>
+                <h3>Our History</h3>
+                <p>Founded in 1985, DAV Public School has been serving the community for over 35 years. We started with just 200 students and now have over 2000 students enrolled.</p>
+            </article>
+            
+            <article>
+                <h3>Our Mission</h3>
+                <p>To provide a stimulating learning environment that encourages students to achieve their full potential academically, socially, and emotionally.</p>
+            </article>
+            
+            <article>
+                <h3>Our Vision</h3>
+                <p>To create globally competent citizens who are equipped to face the challenges of the 21st century with confidence and integrity.</p>
+            </article>
+        </section>
+        
+        <section id="academics" class="academics">
+            <h2>Academic Programs</h2>
+            <p>We offer comprehensive academic programs from Class 1 to 12, following the CBSE curriculum with additional focus on:</p>
+            
+            <article>
+                <h3>Science Stream</h3>
+                <p>Physics, Chemistry, Biology, Mathematics, Computer Science</p>
+            </article>
+            
+            <article>
+                <h3>Commerce Stream</h3>
+                <p>Accountancy, Business Studies, Economics, Mathematics</p>
+            </article>
+            
+            <article>
+                <h3>Humanities Stream</h3>
+                <p>History, Political Science, Geography, Psychology, Sociology</p>
+            </article>
+        </section>
+        
+        <aside>
+            <h3>📚 Quick Facts</h3>
+            <p><strong>Established:</strong> 1985</p>
+            <p><strong>Students:</strong> 2000+</p>
+            <p><strong>Teachers:</strong> 85+</p>
+            <p><strong>CBSE Affiliation:</strong> Since 1987</p>
+            <p><strong>Sports Facilities:</strong> Basketball, Cricket, Football, Swimming</p>
+        </aside>
+        
+        <section id="activities" class="activities">
+            <h2>Co-curricular Activities</h2>
+            <article>
+                <h3>Sports</h3>
+                <p>Annual Sports Day, Inter-school competitions, Yoga classes</p>
+            </article>
+            
+            <article>
+                <h3>Clubs</h3>
+                <p>Science Club, Literary Club, Eco Club, Music Club, Drama Club</p>
+            </article>
+            
+            <article>
+                <h3>Events</h3>
+                <p>Annual Day, Science Exhibition, Cultural Fest, Educational Trips</p>
+            </article>
+        </section>
+        
+        <section id="achievements" class="achievements">
+            <h2>Our Achievements</h2>
+            <article>
+                <h3>Academic Excellence</h3>
+                <p>95%+ pass percentage in CBSE Board exams for last 5 years</p>
+            </article>
+            
+            <article>
+                <h3>Sports Champions</h3>
+                <p>District level champions in basketball and athletics</p>
+            </article>
+            
+            <article>
+                <h3>Science Olympiad</h3>
+                <p>10 students qualified for National Science Olympiad 2023</p>
+            </article>
+        </section>
+    </main>
+    
+    <footer>
+        <div>
+            <h3>Contact Information</h3>
+            <p>DAV Public School, Sector 14, Rohini, Delhi - 110085</p>
+            <p>Phone: 011-27854321 | Email: info@davrohini.com</p>
+        </div>
+        
+        <div class="project-info">
+            <p><strong>Computer Project - Semantic HTML</strong></p>
+            <p>Submitted by: Rohan Sharma | Class: 9-A | Roll No: 25</p>
+            <p>Submitted to: Mrs. Sharma (Computer Teacher)</p>
+            <p>Date: 15th March 2024</p>
+        </div>
+        
+        <p>&copy; 2024 DAV Public School. All rights reserved.</p>
+    </footer>
+</body>
+</html>
